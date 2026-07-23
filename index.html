@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sofra Malsorit | Kuzhinë Autentike Shqiptare — Utica, MI</title>
+<meta name="description" content="Sofra Malsorit — homestyle Albanian cooking in downtown Utica, Michigan. Byrek, qofte, lamb from the spit rotisserie, and the honor of the sofra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --char:#1b1512;
+    --ink:#2b241f;
+    --parchment:#f4ead9;
+    --parchment-2:#ede0c9;
+    --ember:#a3352a;
+    --ember-dark:#7e281f;
+    --copper:#b9793f;
+    --olive:#6b6f4c;
+    --cream-line:#dcc9a3;
+    --paper:#fbf6ec;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Karla',sans-serif;background:var(--parchment);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-0.01em;color:var(--char);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .al{font-style:italic;color:#8a7358;font-weight:500;}
+  .sep{color:#c2a274; font-style:normal; margin:0 6px;}
+
+  .carve-divider{
+    height:22px;width:100%;
+    background-image:
+      linear-gradient(135deg, var(--copper) 25%, transparent 25%),
+      linear-gradient(225deg, var(--copper) 25%, transparent 25%),
+      linear-gradient(45deg, var(--copper) 25%, transparent 25%),
+      linear-gradient(315deg, var(--copper) 25%, transparent 25%);
+    background-position: 11px 0, 11px 0, 0 0, 0 0;
+    background-size: 22px 22px; background-repeat: repeat-x; opacity:0.55;
+  }
+  .carve-divider.dark{opacity:0.35;}
+
+  header{position:sticky; top:0; z-index:100; background:rgba(27,21,18,0.95); backdrop-filter:blur(6px); border-bottom:1px solid rgba(220,201,163,0.15);}
+  nav.wrap{display:flex; align-items:center; justify-content:space-between; min-height:76px; padding-top:12px; padding-bottom:12px; gap:16px; flex-wrap:wrap;}
+  html, body{margin:0; padding:0;}
+  header{margin:0; padding:0;}
+  .brand{font-family:'Fraunces',serif; font-weight:700; font-size:1.25rem; color:var(--parchment); letter-spacing:0.02em; flex:0 0 auto;}
+  .brand span{color:var(--copper);}
+  .navlinks{display:flex; align-items:center; gap:24px; flex-wrap:wrap;}
+  .navlinks a.navlink{color:var(--parchment-2); font-size:0.86rem; font-weight:500; opacity:0.9; transition:opacity .2s; white-space:nowrap;}
+  .navlinks a.navlink .al{color:#c9a97e; font-size:0.86rem;}
+  .navlinks a.navlink:hover{opacity:1; color:var(--copper);}
+  .btn{display:inline-block; padding:11px 20px; border-radius:2px; font-family:'Karla',sans-serif; font-weight:700; font-size:0.84rem; letter-spacing:0.02em; text-transform:uppercase; cursor:pointer; border:1.5px solid transparent; transition:all .2s; text-align:center;}
+  .btn-primary{background:var(--ember); color:var(--paper);}
+  .btn-primary:hover{background:var(--ember-dark);}
+  .btn-outline{background:transparent; color:var(--parchment); border-color:rgba(244,234,217,0.4);}
+  .btn-outline:hover{border-color:var(--copper); color:var(--copper);}
+  .btn-dark-outline{background:transparent; color:var(--ink); border-color:var(--ink);}
+  .btn-dark-outline:hover{border-color:var(--ember); color:var(--ember);}
+  .navmenu-toggle{display:none; color:var(--parchment); font-size:1.6rem; background:none; border:none; cursor:pointer;}
+
+  /* HERO — real photo of the space, dark tint to match the original site's treatment,
+     with a woven-pattern fallback underneath in case the image is slow/unavailable */
+  .hero{
+    position:relative; min-height:88vh; display:flex; align-items:flex-end; color:var(--parchment);
+    background-color:#241b16;
+    background-image:
+      linear-gradient(0deg, rgba(15,11,9,0.88) 0%, rgba(15,11,9,0.55) 45%, rgba(15,11,9,0.72) 100%),
+      url('https://cdn01.s4shops.com/skytabweb/uploads/275d9d9e-b2ec-f011-8196-6045bdb3995b/4f7ba9b7-0810-f111-a69a-000d3ae51c49.jpg');
+    background-size:cover; background-position:center; background-repeat:no-repeat;
+  }
+  .hero-inner{padding:80px 24px 56px; width:100%;}
+  .eyebrow-hero{font-family:'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:0.14em; font-size:0.74rem; color:var(--copper); margin-bottom:18px;}
+  .eyebrow-hero .al{color:#d9b98a;}
+  .hero h1{font-size:clamp(2.4rem, 5.6vw, 4.6rem); color:var(--parchment); line-height:1.04; max-width:820px;}
+  .hero-al-title{font-family:'Fraunces',serif; font-style:italic; font-weight:500; font-size:clamp(1.2rem,2.6vw,1.7rem); color:#d9b98a; margin-top:8px;}
+  .hero p.tag{font-size:clamp(1rem,1.9vw,1.2rem); margin-top:20px; max-width:560px; color:var(--parchment-2); font-weight:500;}
+  .hero p.tag-al{font-size:0.98rem; margin-top:8px; max-width:560px; color:#c9a97e; font-style:italic;}
+  .hero-actions{display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;}
+  .hero-actions .btn small{display:block; font-size:0.7rem; opacity:0.7; text-transform:none; font-weight:500; margin-top:2px;}
+  .hero-meta{margin-top:40px; display:flex; gap:32px; flex-wrap:wrap; font-family:'IBM Plex Mono',monospace; font-size:0.82rem; color:var(--parchment-2);}
+  .hero-meta strong{color:var(--copper); display:block; font-size:0.68rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:4px;}
+
+  section{padding:88px 0;}
+  .section-label{font-family:'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:0.14em; font-size:0.74rem; color:var(--ember); margin-bottom:12px; display:block;}
+  .section-label .al{color:var(--olive); text-transform:none; letter-spacing:0; font-style:italic;}
+  .section-title{font-size:clamp(1.8rem,3.2vw,2.5rem); max-width:640px;}
+  .section-title-al{font-family:'Fraunces',serif; font-style:italic; font-weight:500; color:#8a7358; font-size:clamp(1.1rem,2vw,1.4rem); margin-top:8px; max-width:600px;}
+  .lede{max-width:620px; font-size:1.04rem; color:#4a4038; margin-top:16px;}
+  .lede-al{max-width:620px; font-size:0.96rem; color:#8a7358; font-style:italic; margin-top:8px;}
+
+  .about-grid{display:grid; grid-template-columns:0.9fr 1.1fr; gap:60px; align-items:center;}
+  .about-grid img{border-radius:2px; box-shadow:0 18px 40px -14px rgba(27,21,18,0.35); width:100%; height:420px; object-fit:cover;}
+  .about-quote{font-family:'Fraunces',serif; font-style:italic; font-size:1.22rem; color:var(--ember-dark); border-left:3px solid var(--copper); padding-left:20px; margin:20px 0;}
+  .about-quote .al{display:block; font-size:1rem; opacity:0.85; margin-bottom:8px; font-style:italic; color:#8a7358;}
+
+  .band{background:var(--char); color:var(--parchment); padding:88px 0; text-align:center; position:relative; overflow:hidden;}
+  .band::before{content:""; position:absolute; inset:0; opacity:0.16; background:url('https://cdn01.s4shops.com/skytabweb/uploads/275d9d9e-b2ec-f011-8196-6045bdb3995b/dab49522-0910-f111-a69a-000d3ae51c49.png') center/cover;}
+  .band-inner{position:relative; max-width:680px; margin:0 auto;}
+  .band h2{color:var(--parchment); font-size:clamp(1.8rem,3.4vw,2.4rem);}
+  .band .section-title-al{color:#d9b98a; margin:8px auto 0;}
+  .band p{color:var(--parchment-2); margin-top:16px; font-size:1.02rem;}
+  .band p.al{color:#c9a97e; margin-top:8px; font-size:0.94rem;}
+
+  #menu{background:var(--paper);}
+  .menu-head{margin-bottom:36px;}
+  .menu-view-toggle{display:flex; gap:10px; margin-top:24px; flex-wrap:wrap;}
+  .view-tab{font-family:'IBM Plex Mono',monospace; font-size:0.78rem; padding:9px 16px; border:1.5px solid var(--cream-line); border-radius:20px; background:transparent; color:var(--ink); cursor:pointer; transition:all .2s;}
+  .view-tab .al{font-style:italic; opacity:0.75;}
+  .view-tab.active{background:var(--ember); border-color:var(--ember); color:var(--paper);}
+  .view-tab.active .al{color:rgba(255,255,255,0.8);}
+  .view-tab:not(.active):hover{border-color:var(--ember); color:var(--ember-dark);}
+  .menu-photo-view{padding-top:8px; padding-bottom:20px;}
+  .menu-photo-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
+  .menu-photo-grid img{width:100%; border-radius:4px; border:1px solid var(--cream-line); box-shadow:0 14px 32px -16px rgba(27,21,18,0.35);}
+  @media (max-width:700px){.menu-photo-grid{grid-template-columns:1fr;}}
+
+  .menu-jump{position:sticky; top:90px; z-index:50; background:var(--paper); padding:14px 0; border-bottom:1px solid var(--cream-line); margin-bottom:8px; overflow-x:auto; white-space:nowrap;}
+  .menu-jump .wrap{display:flex; gap:10px;}
+  .pill{font-family:'IBM Plex Mono',monospace; font-size:0.74rem; padding:7px 13px; border:1px solid var(--cream-line); border-radius:20px; color:var(--ink); flex:0 0 auto; transition:all .2s;}
+  .pill.active, .pill:hover{background:var(--ember); border-color:var(--ember); color:var(--paper);}
+  .menu-cat{padding-top:56px; scroll-margin-top:165px;}
+  .menu-cat-head{display:flex; align-items:baseline; gap:14px; margin-bottom:6px; flex-wrap:wrap;}
+  .menu-cat-head h3{font-size:1.6rem;}
+  .menu-cat-head .al-name{font-family:'IBM Plex Mono',monospace; font-size:0.82rem; color:var(--olive); text-transform:uppercase; letter-spacing:0.05em;}
+  .menu-note{font-size:0.9rem; color:#6b6055; margin-bottom:24px; font-style:italic;}
+  .menu-grid{display:grid; grid-template-columns:1fr 1fr; gap:0 48px;}
+  .menu-item{display:flex; justify-content:space-between; gap:16px; padding:15px 0; border-bottom:1px dashed var(--cream-line);}
+  .menu-item.unavailable{opacity:0.45;}
+  .item-name{font-weight:700; font-size:1rem;}
+  .item-name .en-sub{font-weight:400; color:#8a7d6d; font-size:0.94rem;}
+  .item-desc{font-size:0.88rem; color:#5c5148; margin-top:4px; line-height:1.5;}
+  .item-desc-al{font-size:0.84rem; color:#a08a68; font-style:italic; margin-top:2px; line-height:1.5;}
+  .item-tag{font-family:'IBM Plex Mono',monospace; font-size:0.66rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--ember); display:inline-block; margin-top:6px;}
+  .item-price{font-family:'IBM Plex Mono',monospace; font-weight:500; white-space:nowrap; color:var(--ember-dark); font-size:1rem; padding-top:2px;}
+  .item-price.mp{color:#8a7d6d; font-size:0.8rem;}
+  .featured-photo{margin-top:34px; border-radius:2px; overflow:hidden; position:relative; box-shadow:0 20px 44px -18px rgba(27,21,18,0.4); background:#0f0b09;}
+  .featured-photo img{width:100%; height:340px; object-fit:contain; object-position:center;}
+  .featured-photo figcaption{background:var(--char); color:var(--parchment-2); font-family:'IBM Plex Mono',monospace; font-size:0.76rem; padding:12px 18px;}
+  .featured-photo figcaption .al{display:block; color:#c9a97e; margin-top:3px;}
+
+  /* GALLERY — placeholder state, explained to owner in chat, ready to swap for real photos */
+  .gallery-note{background:var(--paper); border:1px dashed var(--cream-line); border-radius:4px; padding:18px 22px; margin-bottom:28px; font-size:0.88rem; color:#6b6055;}
+  .gallery-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:6px;}
+  .gallery-ph{aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--char), #3a2c22); color:#c9a97e; font-family:'IBM Plex Mono',monospace; font-size:0.7rem; text-align:center; padding:12px; border-radius:2px;}
+
+  #reviews{background:var(--parchment-2);}
+  .review-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:22px;}
+  .review-card{background:var(--paper); border:1px solid var(--cream-line); border-radius:4px; padding:26px 28px;}
+  .review-card .stars{color:var(--copper); letter-spacing:2px; font-size:0.95rem; margin-bottom:10px;}
+  .review-card .quote{font-family:'Fraunces',serif; font-style:italic; color:var(--ink); font-size:1rem; line-height:1.55;}
+  .review-card .reviewer{margin-top:14px; font-family:'IBM Plex Mono',monospace; font-size:0.76rem; color:var(--ember-dark); font-weight:500;}
+  .review-card .reviewer span{color:#8a7d6d; font-weight:400;}
+  .review-cta{display:flex; align-items:center; justify-content:space-between; gap:20px; margin-top:32px; padding-top:28px; border-top:1px dashed var(--cream-line); flex-wrap:wrap;}
+  .review-cta p{color:#5c5148; font-size:0.94rem;}
+  .review-cta p .al{display:block; color:#8a7358; font-style:italic; font-size:0.88rem; margin-top:4px;}
+
+  #visit{background:var(--char); color:var(--parchment);}
+  .visit-grid{display:grid; grid-template-columns:1fr 1fr; gap:52px;}
+  #visit .section-label{color:var(--copper);}
+  #visit h2{color:var(--parchment);}
+  #visit .section-title-al{color:#d9b98a;}
+  .contact-row{display:flex; gap:16px; padding:15px 0; border-bottom:1px solid rgba(244,234,217,0.14);}
+  .contact-row strong{font-family:'IBM Plex Mono',monospace; font-size:0.68rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--copper); min-width:100px;}
+  .hours-table{width:100%; border-collapse:collapse;}
+  .hours-table td{padding:8px 0; font-size:0.92rem; border-bottom:1px solid rgba(244,234,217,0.1);}
+  .hours-table td:last-child{text-align:right; font-family:'IBM Plex Mono',monospace; color:var(--parchment-2);}
+  .map-frame{border-radius:2px; overflow:hidden; border:1px solid rgba(244,234,217,0.15); height:100%; min-height:280px;}
+  .map-frame iframe{width:100%; height:100%; min-height:280px; border:0; filter:grayscale(0.3) contrast(1.05);}
+
+  footer{background:#120e0b; color:var(--parchment-2); padding:44px 0 26px;}
+  .foot-grid{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;}
+  .foot-links{display:flex; gap:22px; font-size:0.86rem; flex-wrap:wrap;}
+  .foot-links a:hover{color:var(--copper);}
+  .foot-social{display:flex; gap:14px;}
+  .foot-social a{width:36px; height:36px; border:1px solid rgba(244,234,217,0.25); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.78rem; transition:all .2s;}
+  .foot-social a:hover{border-color:var(--copper); color:var(--copper);}
+  .foot-bottom{margin-top:32px; padding-top:20px; border-top:1px solid rgba(244,234,217,0.1); font-size:0.78rem; color:#8a7f73; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+
+  /* RESERVATION MODAL */
+  .modal-overlay{position:fixed; inset:0; background:rgba(15,11,9,0.75); z-index:200; display:none; align-items:center; justify-content:center; padding:20px;}
+  .modal-overlay.open{display:flex;}
+  .modal{background:var(--paper); border-radius:4px; max-width:480px; width:100%; padding:36px; position:relative; max-height:90vh; overflow-y:auto;}
+  .modal h3{font-size:1.4rem; margin-bottom:4px;}
+  .modal .section-title-al{font-size:1rem; margin:0 0 16px;}
+  .modal p.helper{font-size:0.86rem; color:#6b6055; margin-bottom:22px;}
+  .modal-close{position:absolute; top:16px; right:18px; background:none; border:none; font-size:1.4rem; cursor:pointer; color:#6b6055;}
+  .form-row{margin-bottom:16px;}
+  .form-row label{display:block; font-family:'IBM Plex Mono',monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--ember-dark); margin-bottom:6px;}
+  .form-row input, .form-row textarea{width:100%; padding:10px 12px; border:1px solid var(--cream-line); border-radius:2px; font-family:'Karla',sans-serif; font-size:0.94rem; background:#fff; color:var(--ink);}
+  .form-row textarea{resize:vertical; min-height:60px;}
+  .form-two{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .form-note{font-size:0.8rem; color:#8a7d6d; margin-top:14px; line-height:1.5;}
+  .modal .btn-primary{width:100%; padding:13px; margin-top:6px;}
+
+  @media (max-width:860px){
+    .navlinks{position:fixed; top:90px; left:0; right:0; background:var(--char); flex-direction:column; align-items:flex-start; padding:24px; gap:16px; transform:translateY(-140%); transition:transform .3s; border-bottom:1px solid rgba(244,234,217,0.15); max-height:80vh; overflow-y:auto;}
+    .navlinks.open{transform:translateY(0);}
+    .navmenu-toggle{display:block;}
+    .about-grid, .visit-grid{grid-template-columns:1fr;}
+    .menu-grid{grid-template-columns:1fr;}
+    .review-grid{grid-template-columns:1fr;}
+    .review-cta{flex-direction:column; text-align:center;}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{flex-direction:column; text-align:center;}
+    .form-two{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="brand">SOFRA <span>e</span> MALSORIT</a>
+    <div class="navlinks" id="navlinks">
+      <a href="#about" class="navlink">About <span class="al">· Rreth Nesh</span></a>
+      <a href="#menu" class="navlink">Menu <span class="al">· Menuja</span></a>
+      <a href="#gallery" class="navlink">Gallery <span class="al">· Galeria</span></a>
+      <a href="#reviews" class="navlink">Reviews <span class="al">· Vlerësime</span></a>
+      <a href="#visit" class="navlink">Visit Us <span class="al">· Na Vizitoni</span></a>
+      <a href="tel:5867997075" class="btn btn-outline">Call to Order<small style="display:block;font-size:0.68rem;opacity:0.75;text-transform:none;font-weight:500;margin-top:2px;">(586) 799-7075</small></a>
+      <a href="#" class="btn btn-primary" id="reserveBtnNav">Reserve <span class="al" style="color:rgba(255,255,255,0.75)">· Rezervo</span></a>
+    </div>
+    <button class="navmenu-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  </nav>
+</header>
+
+<div id="top" class="hero">
+  <div class="hero-inner wrap">
+    <span class="eyebrow-hero">Downtown Utica, Michigan <span class="al">· Qendra e Utica-s</span></span>
+    <h1>Taste the heart of Albania.</h1>
+    <p class="hero-al-title">Shijo zemrën e Shqipërisë.</p>
+    <p class="tag">Homestyle cooking from the Malësia highlands — byrek, qofte off the grill, and lamb from the spit rotisserie, made the way it's always been made.</p>
+    <p class="tag-al">Gatim shtëpiak nga malësia — byrek, qofte në skarë dhe qengji në hell, ashtu siç është bërë gjithmonë.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-primary">View Full Menu <small>Shiko Menunë</small></a>
+      <a href="#" class="btn btn-outline" id="reserveBtnHero">Reserve a Table <small>Rezervo Tavolinë</small></a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>Address · Adresa</strong>7660 Auburn Rd, Utica, MI 48317</div>
+      <div><strong>Hours · Orari</strong>Tue–Sun, 10am–9pm <span style="opacity:0.7">· E Martë–E Diel</span><br><span style="opacity:0.65">Closed Mondays · Mbyllur të Hënën</span></div>
+      <div><strong>Call to Order · Telefono për Porosi</strong>(586) 799-7075</div>
+    </div>
+  </div>
+</div>
+
+<div class="carve-divider dark"></div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <img src="https://cdn01.s4shops.com/skytabweb/uploads/275d9d9e-b2ec-f011-8196-6045bdb3995b/77de7197-0910-f111-a69a-000d3ae51c49.png" alt="Sofra Malsorit interior">
+    <div>
+      <span class="section-label">About Us <span class="al">· Rreth Nesh</span></span>
+      <h2 class="section-title">Born from the sofra — the honor of the shared table.</h2>
+      <p class="section-title-al">Lindur nga sofra — nderi i tryezës së përbashkët.</p>
+      <p class="about-quote">
+        <span class="al">"Sofra e Malsorit lindi nga dashuria për traditën, mikpritjen dhe shijen e vërtetë shqiptare."</span>
+        Sofra e Malsorit was born from a deep love for tradition, hospitality, and the authentic flavors of Albania.
+      </p>
+      <p class="lede">Every detail here — from the carved wood to the aroma of the food — is a return to our roots, to home, to generosity, and to the honor of the Albanian table. Welcome to our table.</p>
+      <p class="lede-al">Çdo detaj këtu — nga druri i gdhendur te aroma e ushqimit — është një kthim tek rrënjët tona, tek shtëpia, tek bujaria dhe tek nderi i sofrës. Mirë se vini në sofrën tonë.</p>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap band-inner">
+    <span class="section-label" style="color:var(--copper)">Bring Tradition Home <span class="al" style="color:#c9a97e">· Sillni Traditën në Shtëpi</span></span>
+    <h2>Authenticity on every plate</h2>
+    <p class="section-title-al">Autenticitet në çdo pjatë</p>
+    <p>Each meal is a journey into Albania's rich culinary heritage — fresh ingredients meet centuries-old recipes to create dishes that delight both heart and palate, whether you're dining in or ordering to go.</p>
+    <p class="al">Çdo vakt është një udhëtim në trashëgiminë kulinare të Shqipërisë — përbërës të freskët takohen me receta shekullore, qoftë duke ngrënë brenda apo duke porositur për t'u marrë.</p>
+    <div class="hero-actions" style="justify-content:center; margin-top:26px;">
+      <a href="tel:5867997075" class="btn btn-primary">Call to Order <small>Telefono për Porosi · (586) 799-7075</small></a>
+    </div>
+  </div>
+</div>
+
+<section id="menu">
+  <div class="wrap menu-head">
+    <span class="section-label">The Full Menu <span class="al">· Menuja e Plotë</span></span>
+    <h2 class="section-title">Everything we make, all in one place.</h2>
+    <p class="section-title-al">Gjithçka që gatuajmë, në një vend të vetëm.</p>
+    <div class="menu-view-toggle">
+      <button class="view-tab active" id="tabText" type="button">Read the Menu <span class="al">· Lexo Menunë</span></button>
+      <button class="view-tab" id="tabPhotos" type="button">Photos of Our Menu <span class="al">· Foto të Menusë</span></button>
+    </div>
+  </div>
+
+  <div id="menuPhotoView" class="wrap menu-photo-view" style="display:none;">
+    <p class="menu-note" style="margin-bottom:20px;">Real photos of our printed menu. <span class="al">Foto reale të menusë sonë të shtypur.</span></p>
+    <div class="menu-photo-grid">
+      <img src="assets/menu-page-1-meze-salads.png" alt="Menu page — Meze and Salads">
+      <img src="assets/menu-page-2-hot-burgers.png" alt="Menu page — Hot Dishes and Burgers">
+      <img src="assets/menu-page-3-tradicionale.png" alt="Menu page — Traditional Dishes">
+      <img src="assets/menu-page-4-byrek.png" alt="Menu page — Byrek and Pies">
+    </div>
+  </div>
+
+  <div id="menuTextView">
+  <div class="menu-jump">
+    <div class="wrap">
+      <a href="#cat-meze" class="pill">Meze</a>
+      <a href="#cat-salads" class="pill">Salads · Sallata</a>
+      <a href="#cat-byrek" class="pill">Byrek & Specialties</a>
+      <a href="#cat-hot" class="pill">Hot Dishes · Gatime</a>
+      <a href="#cat-trad" class="pill">Traditional · Tradicionale</a>
+      <a href="#cat-grill1" class="pill">Meats & Grill · Mishra</a>
+      <a href="#cat-grill2" class="pill">Lamb · Qengji</a>
+      <a href="#cat-burgers" class="pill">Burgers</a>
+      <a href="#cat-desserts" class="pill">Desserts · Ëmbëlsira</a>
+      <a href="#cat-drinks" class="pill">Beverages · Pije</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <div class="menu-cat" id="cat-meze">
+      <div class="menu-cat-head"><h3>Meze</h3><span class="al-name">Meze — Snack</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Bruschetta</div>
+          <div class="item-desc">Toasted bread topped with a mixture of tomatoes, garlic, Parmesan cheese, fresh basil, and balsamic.</div>
+          <div class="item-desc-al">Bukë e thekur me domate, hudhra, djathë parmigiano, borzilok të freskët dhe balsamik.</div></div><div class="item-price">$11</div></div>
+        <div class="menu-item"><div><div class="item-name">Krepa <span class="en-sub">— Crepe</span></div>
+          <div class="item-desc">Nutella, banana, strawberry.</div>
+          <div class="item-desc-al">Nutella, banane, luleshtrydhe.</div></div><div class="item-price">$11</div></div>
+        <div class="menu-item"><div><div class="item-name">Pancakes</div>
+          <div class="item-desc">Served with syrup or honey.</div>
+          <div class="item-desc-al">Shërbehen me shurup ose mjaltë.</div></div><div class="item-price">$10</div></div>
+        <div class="menu-item"><div><div class="item-name">Petulla me Mjaltë <span class="en-sub">— Albanian Pancakes</span></div>
+          <div class="item-desc">Albanian-style fried dough drizzled with honey.</div>
+          <div class="item-desc-al">Petulla shqiptare të skuqura, të spërkatura me mjaltë.</div></div><div class="item-price">$15</div></div>
+        <div class="menu-item"><div><div class="item-name">Appetizers Mix <span class="en-sub">— Miks Antipastash</span></div></div><div class="item-price">$25</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-salads">
+      <div class="menu-cat-head"><h3>Salads</h3><span class="al-name">Sallata</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Sallatë Lakne <span class="en-sub">— Cabbage Salad</span></div>
+          <div class="item-desc">Shredded cabbage, salt, pepper, olive oil, vinegar.</div>
+          <div class="item-desc-al">Lakër e grirë, kripë, piper, vaj ulliri, uthull.</div></div><div class="item-price">S $5.25 · M $11.25</div></div>
+        <div class="menu-item"><div><div class="item-name">Sallatë Pule <span class="en-sub">— Chicken Salad</span></div>
+          <div class="item-desc">Tomato, cucumber, and onions, topped with feta cheese and grilled chicken.</div>
+          <div class="item-desc-al">Domate, kastravec dhe qepë, me djathë feta dhe pulë të pjekur në skarë.</div></div><div class="item-price">$13.50</div></div>
+        <div class="menu-item"><div><div class="item-name">Sallatë Shtëpie <span class="en-sub">— House Salad</span></div>
+          <div class="item-desc">Tomato, cucumber, and onion, topped with feta cheese.</div>
+          <div class="item-desc-al">Domate, kastravec dhe qepë, me djathë feta.</div></div><div class="item-price">S $6.50 · M $8.50 · L $14.50</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-byrek">
+      <div class="menu-cat-head"><h3>Byrek & Specialties</h3><span class="al-name">Byrek & Specialitete</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Byrek (Cheese)</div>
+          <div class="item-desc">Savory pastry filled with feta cheese, baked golden.</div>
+          <div class="item-desc-al">Byrek me djathë feta, i pjekur në ngjyrë të artë.</div></div><div class="item-price">$7</div></div>
+        <div class="menu-item"><div><div class="item-name">Byrek (Mish) <span class="en-sub">— Meat Pie</span></div>
+          <div class="item-desc">Savory pastry filled with ground beef and onions, baked golden.</div>
+          <div class="item-desc-al">Byrek me mish të grirë viçi dhe qepë, i pjekur në ngjyrë të artë.</div></div><div class="item-price">$7</div></div>
+        <div class="menu-item"><div><div class="item-name">Byrek (Spinaq) <span class="en-sub">— Spinach Pie</span></div>
+          <div class="item-desc">Savory pastry filled with feta cheese and spinach.</div>
+          <div class="item-desc-al">Byrek me djathë feta dhe spinaq.</div></div><div class="item-price">$7</div></div>
+        <div class="menu-item"><div><div class="item-name">Chicken Pita</div>
+          <div class="item-desc">Lettuce, tomatoes, mayonnaise, American cheese, grilled chicken in pita bread.</div>
+          <div class="item-desc-al">Marule, domate, majonezë, djathë amerikan, pulë në skarë në bukë pita.</div></div><div class="item-price">$8.75</div></div>
+        <div class="menu-item"><div><div class="item-name">Fli <span class="en-sub">— Layered Crêpe</span></div>
+          <div class="item-desc">Thin hand-made dough layers, slow baked, brushed with kajmak and house butter.</div>
+          <div class="item-desc-al">Shtresa të holla brumi të bëra me dorë, të lyera me kajmak dhe gjalpë shtëpie.</div></div><div class="item-price">$15</div></div>
+        <div class="menu-item"><div><div class="item-name">Grilled Chicken Sub</div>
+          <div class="item-desc">Grilled chicken, lettuce, tomatoes, American cheese, mayonnaise on a toasted bun.</div>
+          <div class="item-desc-al">Pulë në skarë, marule, domate, djathë amerikan dhe majonezë në bukë të thekur.</div></div><div class="item-price">$13.75</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-hot">
+      <div class="menu-cat-head"><h3>Hot Dishes</h3><span class="al-name">Gatime Ngrohta</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Groshë me Mish <span class="en-sub">— Bean Stew with Beef</span></div>
+          <div class="item-desc">Albanian-style bean stew with beef, slow-simmered with aromatic spices.</div>
+          <div class="item-desc-al">Groshë shqiptare me mish viçi, e ziera ngadalë me erëza.</div></div><div class="item-price">$12</div></div>
+        <div class="menu-item"><div><div class="item-name">Makarona me Gjalpë <span class="en-sub">— Butter Pasta</span></div></div><div class="item-price">$5</div></div>
+        <div class="menu-item"><div><div class="item-name">Mish me Lakna <span class="en-sub">— Beef with Cabbage</span></div></div><div class="item-price">$15</div></div>
+        <div class="menu-item"><div><div class="item-name">Pilaf <span class="en-sub">— Rice Pilaf</span></div></div><div class="item-price">$5</div></div>
+        <div class="menu-item"><div><div class="item-name">Supë Pule me Perime <span class="en-sub">— Chicken & Vegetable Soup</span></div></div><div class="item-price">$15</div></div>
+        <div class="menu-item"><div><div class="item-name">Tasqebab <span class="en-sub">— Beef Goulash</span></div>
+          <div class="item-desc">Traditional Balkan slow-cooked beef stew with onions, paprika, and spices.</div>
+          <div class="item-desc-al">Tasqebap ballkanik tradicional, mish viçi i gatuar ngadalë me qepë dhe erëza.</div></div><div class="item-price">$13.50</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-trad">
+      <div class="menu-cat-head"><h3>Traditional Dishes</h3><span class="al-name">Tradicionale</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Bukë Gruri <span class="en-sub">— Wheat Bread</span></div>
+          <div class="item-desc">Freshly made wheat bread.</div>
+          <div class="item-desc-al">Bukë gruri e freskët, e bërë në shtëpi.</div></div><div class="item-price">$2</div></div>
+        <div class="menu-item"><div><div class="item-name">Bukë Misri + Salcë Kosi <span class="en-sub">— Cornbread + Yogurt Sauce</span></div></div><div class="item-price">$15</div></div>
+        <div class="menu-item"><div><div class="item-name">Djath i Zier <span class="en-sub">— Boiled Cheese</span></div>
+          <div class="item-desc">Slowly cooked mozzarella, house butter, and flour.</div>
+          <div class="item-desc-al">Djathë mozzarella i gatuar ngadalë me gjalpë shtëpie dhe miell.</div></div><div class="item-price">$22.75</div></div>
+        <div class="menu-item"><div><div class="item-name">Djath Feta <span class="en-sub">— Feta Cheese</span></div></div><div class="item-price">$3</div></div>
+        <div class="menu-item"><div><div class="item-name">Kajmak <span class="en-sub">— Kaymak</span></div>
+          <div class="item-desc">A thick, tangy clotted cream from the Balkans region.</div>
+          <div class="item-desc-al">Krem i trashë dhe pak i thartë, tradicional në Ballkan.</div></div><div class="item-price">$3</div></div>
+        <div class="menu-item"><div><div class="item-name">Kaçamak <span class="en-sub">— Cornmeal Mash</span></div>
+          <div class="item-desc">Creamy Balkan porridge, slow-cooked with flour, house butter, potato, and mozzarella.</div>
+          <div class="item-desc-al">Kaçamak i kremtë, i gatuar ngadalë me miell, gjalpë, patate dhe mozzarella.</div></div><div class="item-price">$16.50</div></div>
+        <div class="menu-item"><div><div class="item-name">Mix Turshi <span class="en-sub">— Mixed Vegetable Pickle</span></div>
+          <div class="item-desc">Tomato, cucumber, peppers, and cabbage.</div>
+          <div class="item-desc-al">Domate, kastravec, speca dhe lakër.</div></div><div class="item-price">$10</div></div>
+        <div class="menu-item"><div><div class="item-name">Salcë Kosi <span class="en-sub">— Yogurt Sauce</span></div>
+          <div class="item-desc">Yogurt, garlic, and olive oil.</div>
+          <div class="item-desc-al">Kos, hudhra dhe vaj ulliri.</div></div><div class="item-price">$12.50</div></div>
+        <div class="menu-item"><div><div class="item-name">Speca me Gjizë (Hot) <span class="en-sub">— Peppers with Cottage Cheese</span></div>
+          <div class="item-desc">Roasted peppers with cottage cheese — mild or hot.</div>
+          <div class="item-desc-al">Speca të pjekur me gjizë — të butë ose djegës.</div></div><div class="item-price">$11.50</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-grill1">
+      <div class="menu-cat-head"><h3>Meats & Grill</h3><span class="al-name">Mishra I</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Big Mix</div>
+          <div class="item-desc">3 qofte, 3 qebab, 1 suxhuk, 1 chicken breast, with cabbage salad and bread.</div>
+          <div class="item-desc-al">3 qofte, 3 qebapë, 1 suxhuk, 1 gjoks pule, me sallatë lakre dhe bukë.</div></div><div class="item-price">$23.50</div></div>
+        <div class="menu-item"><div><div class="item-name">Mix Plate</div>
+          <div class="item-desc">4 qebab, 4 qofte, with cabbage salad and bread. Kajmak available on the side.</div>
+          <div class="item-desc-al">4 qebapë, 4 qofte, me sallatë lakre dhe bukë. Kajmaku mund të shtohet.</div></div><div class="item-price">$15.25</div></div>
+        <div class="menu-item"><div><div class="item-name">Pleskavica</div>
+          <div class="item-desc">Beef patty with onions and crushed pepper, with a bun and cabbage salad.</div>
+          <div class="item-desc-al">Qebapë viçi me qepë dhe speca të grimcuar, me simite dhe sallatë lakre.</div></div><div class="item-price">$15.25</div></div>
+        <div class="menu-item"><div><div class="item-name">Fërgesë Derri <span class="en-sub">— Pork Fërgesë</span></div>
+          <div class="item-desc">Slowly cooked ground pork with onions and roasted red peppers.</div>
+          <div class="item-desc-al">Mish derri i grirë, i gatuar ngadalë me qepë dhe speca të kuq.</div></div><div class="item-price">$25</div></div>
+        <div class="menu-item"><div><div class="item-name">Qebab (10 pc)</div>
+          <div class="item-desc">Homemade ground beef link sausage, with cabbage salad and bread.</div>
+          <div class="item-desc-al">Suxhuk shtëpie prej mishi viçi, me sallatë lakre dhe bukë.</div></div><div class="item-price">$15.25</div></div>
+        <div class="menu-item"><div><div class="item-name">Qebab (5 pc)</div></div><div class="item-price">$9.50</div></div>
+        <div class="menu-item"><div><div class="item-name">Qofte (7 pc) <span class="en-sub">— Beef Meatballs</span></div>
+          <div class="item-desc">Ground beef meatballs with onions, crushed red pepper, and herbs.</div>
+          <div class="item-desc-al">Qofte viçi me qepë, speca të kuq të grimcuar dhe erëza.</div></div><div class="item-price">$15.25</div></div>
+        <div class="menu-item"><div><div class="item-name">Suxhuk (3 pc) <span class="en-sub">— Spicy Beef Sausage</span></div></div><div class="item-price">$21</div></div>
+      </div>
+      <figure class="featured-photo">
+        <img src="https://d3bjg1d9dlypct.cloudfront.net/online-store/images/c708761c-26bd-4758-ac89-49fb5707f6df.png" alt="Peshk Bronzini — Mediterranean Sea Bass">
+        <figcaption>Peshk Bronzini — whole Mediterranean sea bass, broiled, with fries, house salad, and bread — $24.50
+          <span class="al">Levrek i tërë mesdhetar, i pjekur, me patate, sallatë dhe bukë — $24.50</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="menu-cat" id="cat-grill2">
+      <div class="menu-cat-head"><h3>Lamb & Whole Cuts</h3><span class="al-name">Mishra II</span></div>
+      <div class="menu-note">Sold by the half-kilo (1.1 lb) or full kilo (2.2 lb). <span class="al">Shitet me gjysmë kilogram ose kilogram të plotë.</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Mish Gici Zgarë <span class="en-sub">— Grilled Pork (1.1 lb)</span></div></div><div class="item-price">$15</div></div>
+        <div class="menu-item"><div><div class="item-name">Mish Gici Zgarë <span class="en-sub">— Grilled Pork (2.2 lb)</span></div></div><div class="item-price">$28</div></div>
+        <div class="menu-item"><div><div class="item-name">Mish Qengji në Hell <span class="en-sub">— Lamb on Spit Rotisserie (1.1 lb)</span></div></div><div class="item-price">$32</div></div>
+        <div class="menu-item"><div><div class="item-name">Mish Qengji në Hell <span class="en-sub">— Lamb on Spit Rotisserie (2.2 lb)</span></div></div><div class="item-price">$60</div></div>
+        <div class="menu-item"><div><div class="item-name">Mish Qengji në Furrë <span class="en-sub">— Oven-Roasted Lamb (1.1 lb)</span></div></div><div class="item-price">$28.25</div></div>
+        <div class="menu-item"><div><div class="item-name">Mish Qengji në Furrë <span class="en-sub">— Oven-Roasted Lamb (2.2 lb)</span></div></div><div class="item-price">$50</div></div>
+        <div class="menu-item"><div><div class="item-name">Lamb Chops (4 pc)</div>
+          <div class="item-desc">Served with house fries and a small house salad.</div>
+          <div class="item-desc-al">Shërbehen me patate të skuqura dhe sallatë të vogël shtëpie.</div></div><div class="item-price">$45.25</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-burgers">
+      <div class="menu-cat-head"><h3>Burgers</h3></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Cheeseburger</div>
+          <div class="item-desc">Homemade beef patty, lettuce, tomatoes, mayonnaise, American cheese.</div>
+          <div class="item-desc-al">Qofte viçi shtëpie, marule, domate, majonezë, djathë amerikan.</div></div><div class="item-price">$8</div></div>
+        <div class="menu-item"><div><div class="item-name">Hamburger</div>
+          <div class="item-desc">Homemade beef patty, lettuce, tomatoes, mayonnaise.</div>
+          <div class="item-desc-al">Qofte viçi shtëpie, marule, domate, majonezë.</div></div><div class="item-price">$6.50</div></div>
+        <div class="menu-item"><div><div class="item-name">Patate të Skuqura <span class="en-sub">— Fries</span></div></div><div class="item-price">S $5.40 · L $7.75</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-desserts">
+      <div class="menu-cat-head"><h3>Desserts</h3><span class="al-name">Ëmbëlsira</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Baklava</div>
+          <div class="item-desc">Layers of crisp filo dough, chopped walnuts, sweetened syrup.</div>
+          <div class="item-desc-al">Shtresa brumi filo, arra të grira, shurup i ëmbël.</div></div><div class="item-price">$7</div></div>
+        <div class="menu-item"><div><div class="item-name">Oriz me Tamel <span class="en-sub">— Rice Pudding</span></div></div><div class="item-price">$8</div></div>
+        <div class="menu-item"><div><div class="item-name">Pite me Sherbet <span class="en-sub">— Syrup Pie</span></div>
+          <div class="item-desc">Layers of crisp filo dough, drizzled with sweetened syrup.</div>
+          <div class="item-desc-al">Shtresa brumi filo, të spërkatura me shurup të ëmbël.</div></div><div class="item-price">$6</div></div>
+        <div class="menu-item"><div><div class="item-name">Ravani <span class="en-sub">— Semolina Cake</span></div></div><div class="item-price">$5</div></div>
+        <div class="menu-item"><div><div class="item-name">Tiramisu</div>
+          <div class="item-desc">House-made, coffee-soaked ladyfingers, mascarpone, cocoa.</div>
+          <div class="item-desc-al">E bërë në shtëpi, biskota të njomura në kafe, mascarpone, kakao.</div></div><div class="item-price">$5</div></div>
+        <div class="menu-item"><div><div class="item-name">Trilece</div>
+          <div class="item-desc">Light sponge cake soaked in three types of milk.</div>
+          <div class="item-desc-al">Kek i lehtë i njomur në tri lloje qumështi.</div></div><div class="item-price">$5</div></div>
+      </div>
+    </div>
+
+    <div class="menu-cat" id="cat-drinks" style="padding-bottom:20px;">
+      <div class="menu-cat-head"><h3>Beverages</h3><span class="al-name">Pije</span></div>
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="item-name">Energy Drinks</div></div><div class="item-price mp">Ask server <span class="al">· Pyet</span></div></div>
+        <div class="menu-item"><div><div class="item-name">Uje i Gazuar <span class="en-sub">— Sparkling Water</span></div></div><div class="item-price">$3</div></div>
+        <div class="menu-item unavailable"><div><div class="item-name">Juices <span class="en-sub">— Lëngje</span></div><div class="item-tag">Currently unavailable · Nuk ka</div></div><div class="item-price mp">—</div></div>
+        <div class="menu-item unavailable"><div><div class="item-name">Soft Drinks <span class="en-sub">— Pije Freskuese</span></div><div class="item-tag">Currently unavailable · Nuk ka</div></div><div class="item-price mp">—</div></div>
+      </div>
+    </div>
+
+  </div>
+  </div>
+</section>
+
+<div class="carve-divider"></div>
+
+<section id="gallery">
+  <div class="wrap">
+    <span class="section-label">Our Gallery <span class="al">· Galeria Jonë</span></span>
+    <h2 class="section-title" style="margin-bottom:6px;">A closer look at the sofra.</h2>
+    <p class="section-title-al" style="margin-bottom:20px;">Një vështrim më i afërt te sofra.</p>
+    <div class="gallery-note">
+      <strong>Placeholder photos below.</strong> I couldn't pull real photos automatically — Instagram, Facebook, and TikTok all block automated access, so I can't fetch your posts directly, and I don't have verified photos of your actual food or dining room. Send me a few pictures (from your phone or your Instagram) and I'll drop them in here.
+      <br><br>
+      <span class="al"><strong>Foto të përkohshme më poshtë.</strong> Nuk munda t'i marr fotot vetë — Instagram, Facebook dhe TikTok bllokojnë qasjen automatike. Më dërgo disa foto (nga telefoni ose Instagrami) dhe do t'i vendos këtu.</span>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-ph">Real photo needed<br>Foto e vërtetë nevojitet</div>
+      <div class="gallery-ph">Real photo needed<br>Foto e vërtetë nevojitet</div>
+      <div class="gallery-ph">Real photo needed<br>Foto e vërtetë nevojitet</div>
+      <div class="gallery-ph">Real photo needed<br>Foto e vërtetë nevojitet</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <span class="section-label">Reviews <span class="al">· Vlerësime</span></span>
+    <h2 class="section-title" style="margin-bottom:6px;">What people are saying.</h2>
+    <p class="section-title-al" style="margin-bottom:28px;">Çfarë thonë njerëzit.</p>
+
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Are you ready for home-cooked Albanian food?" A stop for the qebap, byrek me mish, or tasqebab — everything came with fresh homemade bread, and it tasted like age-old family recipes.</p>
+        <div class="reviewer">Sean Stillwell <span>· Google review</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">An unforgettable experience — everything fresh, authentic, and true to the spirit of Malësia. You feel like you're eating at a family table. A must-visit.</p>
+        <div class="reviewer">TGojçaj <span>· Google review</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">WOW — the food is absolutely delicious, and everyone is so friendly. I ordered the bean stew and it tasted like Mom made it. Will be back for sure!</p>
+        <div class="reviewer">Laura A. <span>· Google review</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">Feels like a trip back home. Every detail, from the décor to the family atmosphere, makes you feel like you're sitting at a relative's table. The byrek is almost as good as my mom's — the highest compliment I can give.</p>
+        <div class="reviewer">Sava Shqutaj <span>· Local Guide, Google review</span></div>
+      </div>
+    </div>
+
+    <div class="review-cta">
+      <p>Real reviews from our Google Business page. <span class="al">Vlerësime reale nga faqja jonë e Google Business.</span></p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Sofra+Malsorit+7660+Auburn+Rd+Utica+MI+48317" target="_blank" rel="noopener" class="btn btn-primary">Leave a Google Review <small>Lini një Vlerësim</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <span class="section-label">Visit Us <span class="al">· Na Vizitoni</span></span>
+      <h2 style="margin-bottom:4px;">Come sit at our table.</h2>
+      <p class="section-title-al" style="margin-bottom:24px;">Ejani të uleni në tryezën tonë.</p>
+      <div class="contact-row"><strong>Address<br><span class="al" style="font-size:0.62rem;">Adresa</span></strong><span>7660 Auburn Rd<br>Utica, MI 48317</span></div>
+      <div class="contact-row"><strong>Phone<br><span class="al" style="font-size:0.62rem;">Telefoni</span></strong><span><a href="tel:5867997075">(586) 799-7075</a></span></div>
+      <div class="contact-row"><strong>Email</strong><span><a href="mailto:soframalsorit@gmail.com">soframalsorit@gmail.com</a></span></div>
+      <table class="hours-table" style="margin-top:18px;">
+        <tr><td>Tuesday – Sunday <span style="opacity:0.6">· E Martë – E Diel</span></td><td>10:00 AM – 9:00 PM</td></tr>
+        <tr><td>Monday <span style="opacity:0.6">· E Hënë</span></td><td>Closed · Mbyllur</td></tr>
+      </table>
+    </div>
+    <div class="map-frame">
+      <iframe loading="lazy" allowfullscreen src="https://www.google.com/maps?q=7660+Auburn+Rd,+Utica,+MI+48317&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a href="#top" class="brand" style="font-size:1.05rem;">SOFRA <span>e</span> MALSORIT</a>
+      <div class="foot-links">
+        <a href="#menu">Menu · Menuja</a>
+        <a href="#reviews">Reviews · Vlerësime</a>
+        <a href="#visit">Visit Us · Na Vizitoni</a>
+        <a href="tel:5867997075">Order Now · Porosit</a>
+      </div>
+      <div class="foot-social">
+        <a href="https://www.facebook.com/p/Sofra-e-Malsorit-61578638011341/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/sofra_malsorit/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+        <a href="https://www.tiktok.com/@sofra_malsorit" target="_blank" rel="noopener" aria-label="TikTok">tt</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Sofra Malsorit — Utica, Michigan</span>
+      <span>7660 Auburn Rd, Utica, MI 48317</span>
+    </div>
+  </div>
+</footer>
+
+<!-- RESERVATION MODAL -->
+<div class="modal-overlay" id="reserveModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <h3>Request a Table</h3>
+    <p class="section-title-al">Kërko një Tavolinë</p>
+    <p class="helper">We don't have a live booking system yet, so this fills out a reservation request and opens it in your email, ready to send to us directly. We'll confirm by phone or email. <span class="al" style="display:block;margin-top:6px;">Ende nuk kemi sistem online rezervimesh, prandaj ky formular hap një email gati për t'u dërguar tek ne. Do t'ju konfirmojmë me telefon ose email.</span></p>
+    <form id="reserveForm">
+      <div class="form-row"><label>Name · Emri</label><input type="text" id="rName" required></div>
+      <div class="form-two">
+        <div class="form-row"><label>Phone · Telefoni</label><input type="tel" id="rPhone" required></div>
+        <div class="form-row"><label>Party Size · Numri</label><input type="number" id="rSize" min="1" value="2" required></div>
+      </div>
+      <div class="form-two">
+        <div class="form-row"><label>Date · Data</label><input type="date" id="rDate" required></div>
+        <div class="form-row"><label>Time · Ora</label><input type="time" id="rTime" required></div>
+      </div>
+      <div class="form-row"><label>Notes · Shënime (optional)</label><textarea id="rNotes"></textarea></div>
+      <button type="submit" class="btn btn-primary">Send Request <small>Dërgo Kërkesën</small></button>
+      <p class="form-note">Tapping send opens your email app with everything filled in — you just hit send from there. If it doesn't open, call us directly at (586) 799-7075.</p>
+    </form>
+  </div>
+</div>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const navlinks = document.getElementById('navlinks');
+  toggle.addEventListener('click', () => navlinks.classList.toggle('open'));
+  navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', (e) => {
+    if(a.id !== 'reserveBtnNav') navlinks.classList.remove('open');
+  }));
+
+  const tabText = document.getElementById('tabText');
+  const tabPhotos = document.getElementById('tabPhotos');
+  const textView = document.getElementById('menuTextView');
+  const photoView = document.getElementById('menuPhotoView');
+  tabText.addEventListener('click', () => {
+    tabText.classList.add('active'); tabPhotos.classList.remove('active');
+    textView.style.display = ''; photoView.style.display = 'none';
+  });
+  tabPhotos.addEventListener('click', () => {
+    tabPhotos.classList.add('active'); tabText.classList.remove('active');
+    textView.style.display = 'none'; photoView.style.display = '';
+  });
+
+  const pills = document.querySelectorAll('.menu-jump .pill');
+  const cats = document.querySelectorAll('.menu-cat');
+  const spy = () => {
+    let current = '';
+    cats.forEach(cat => { if (cat.getBoundingClientRect().top < 200) current = cat.id; });
+    pills.forEach(p => p.classList.toggle('active', p.getAttribute('href') === '#' + current));
+  };
+  window.addEventListener('scroll', spy);
+  spy();
+
+  const modal = document.getElementById('reserveModal');
+  const openModal = (e) => { e.preventDefault(); modal.classList.add('open'); navlinks.classList.remove('open'); };
+  document.getElementById('reserveBtnNav').addEventListener('click', openModal);
+  document.getElementById('reserveBtnHero').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', () => modal.classList.remove('open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+
+  document.getElementById('reserveForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('rName').value;
+    const phone = document.getElementById('rPhone').value;
+    const size = document.getElementById('rSize').value;
+    const date = document.getElementById('rDate').value;
+    const time = document.getElementById('rTime').value;
+    const notes = document.getElementById('rNotes').value;
+    const subject = encodeURIComponent('Reservation Request — ' + name);
+    const body = encodeURIComponent(
+      'New reservation request from the Sofra Malsorit website:\n\n' +
+      'Name: ' + name + '\n' +
+      'Phone: ' + phone + '\n' +
+      'Party size: ' + size + '\n' +
+      'Date: ' + date + '\n' +
+      'Time: ' + time + '\n' +
+      'Notes: ' + (notes || '—') + '\n'
+    );
+    window.location.href = 'mailto:soframalsorit@gmail.com?subject=' + subject + '&body=' + body;
+  });
+</script>
+
+</body>
+</html>
